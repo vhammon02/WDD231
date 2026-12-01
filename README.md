@@ -2,7 +2,7 @@
 
 ## Description
 
-Use this as a starting point to complete the WDD 231 personal activity. We will be pulling data from the National Parks API and building a website for the park of your choice with it.
+This is my WDD 231 personal projects. It includes a portfolio site demo and various small projects to demonstrate my skills.
 
 ## Prerequisites
 
