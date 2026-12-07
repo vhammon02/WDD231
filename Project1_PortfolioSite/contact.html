@@ -13,13 +13,13 @@
 
 <body>
     <header>
-        <div tabindex="0" id="skipLink">
+        <div id="skipLink">
             <a href="#main-content">Skip to main content</a>
         </div>
     <div id="header-content">
         <h1>DeVon Hammon</h1>
-        <button id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="site-navigation" aria-expanded="false">☰</button>
-        <nav id="site-navigation">
+        <button id="menu-toggle" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false">☰</button>
+        <nav id="site-navigation" aria-label="Primary navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="index.html">Projects</a></li>
@@ -34,8 +34,8 @@
 
     
 
-    <main>
-        <section id="main-content">
+    <main id="main-content" tabindex="-1">
+        <section>
             <div id="form-container">
                 <h2>Contact Me</h2>
                 <p>If you would like to get in touch, please fill out the form below:</p>

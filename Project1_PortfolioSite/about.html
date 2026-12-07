@@ -13,13 +13,13 @@
 
 <body>
     <header>
-        <div tabindex="0" id="skipLink">
+        <div id="skipLink">
             <a href="#main-content">Skip to main content</a>
         </div>
     <div id="header-content">
         <h1>DeVon Hammon</h1>
-        <button id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="site-navigation" aria-expanded="false">☰</button>
-        <nav id="site-navigation">
+        <button id="menu-toggle" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false">☰</button>
+        <nav id="site-navigation" aria-label="Primary navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="index.html">Projects</a></li>
@@ -34,11 +34,43 @@
 
     
 
-    <main>
-        <section id="main-content">
-            <div id="about-container">
-                <h2>About Me</h2>
-                <p>Welcome to my portfolio! I am a passionate web developer with a love for creating beautiful and functional websites.</p>
+    <main id="main-content" tabindex="-1">
+        <section class="about-page" aria-labelledby="about-title">
+            <div class="about-intro">
+                <div class="about-intro-copy">
+                    <p class="about-eyebrow">About</p>
+                    <h2 id="about-title">Hello, I’m DeVon Hammon</h2>
+                    <p class="about-lead">I’m building my career in web development, creating useful, approachable digital experiences with thoughtful design and accessible code.</p>
+                    <p>This portfolio is a growing collection of my work, process, and skills. It brings together projects in web development, user interface design, and graphic design.</p>
+                    <nav class="about-links" aria-label="Professional links">
+                        <a href="https://github.com/your-username">GitHub</a>
+                        <a href="https://www.linkedin.com/in/your-profile/">LinkedIn</a>
+                        <a href="resume.pdf">Resume</a>
+                    </nav>
+                </div>
+                <div class="about-photos">
+                    <figure class="about-photo about-photo--portrait">
+                        <img src="images/devon-hammon-professional.jpg" alt="DeVon Hammon in professional attire">
+                    </figure>
+                    <figure class="about-photo about-photo--outdoors">
+                        <img src="images/devon-hammon-outdoors.jpg" alt="DeVon Hammon outdoors in a mountain landscape">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="about-details">
+                <section class="about-detail">
+                    <h3>My professional approach</h3>
+                    <p>I enjoy turning ideas into clear, responsive web pages. My current focus is strengthening my front-end development skills and building interfaces that are easy to use across devices.</p>
+                </section>
+                <section class="about-detail">
+                    <h3>What you’ll find here</h3>
+                    <p>Explore selected projects to see how I approach layout, interaction, visual design, and implementation. Each project is an opportunity to learn, refine my process, and make the next experience better.</p>
+                </section>
+                <section class="about-detail">
+                    <h3>Background and current focus</h3>
+                    <p>Add a short summary of your education, experience, and the kinds of opportunities you’re pursuing. You can also highlight the tools, technologies, or skills you’re currently developing.</p>
+                </section>
             </div>
         </section>
     </main>

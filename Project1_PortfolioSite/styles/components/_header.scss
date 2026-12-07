@@ -11,20 +11,20 @@ div#skipLink {
     color: #fff;
     top: -40px;
     left: 0;
-    background-color: none;
+    background-color: $main-color;
     z-index: 100;
-    padding: 8px;
+    min-height: 44px;
+    padding: var(--space-small) var(--space-medium);
     transition: top 0.5s ease-out;
   }
   a:focus {
-    color: #ffa0a0;
+    color: #fff;
     top: 0px;
   }
 }
 
 header {
   max-width: 100%;
-  overflow: hidden;
 
   div#header-content {
     display: flex;
@@ -32,21 +32,25 @@ header {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 8px;
+    gap: var(--space-small);
+    padding: var(--space-small);
   }
 }
 
 h1 {
-  font-size: 1.5rem;
+  font-size: clamp(1.25rem, 1.1rem + 1vw, 1.5rem);
   color: $main-color;
   margin: 0;
   justify-self: flex-start;
 }
 
 button#menu-toggle {
-  background: none;
-  border: none;
-  font-size: 2rem;
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font-size: 1.75rem;
   cursor: pointer;
   color: $main-color;
 
@@ -69,9 +73,13 @@ header nav {
   }
 
   a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
     text-decoration: none;
     color: $main-color;
-    font-size: 1.2rem;
+    font-size: 1rem;
+    padding: var(--space-small);
   }
 
   ul {
@@ -81,11 +89,11 @@ header nav {
     align-items: center;
     margin: 0;
     padding: 0;
-    padding-top: 8px;
+    padding-top: var(--space-small);
 
     li {
-      margin: 8px;
-      padding: 0 12px;
+      margin: 0;
+      padding: 0 var(--space-small);
       text-decoration: none;
     }
   }

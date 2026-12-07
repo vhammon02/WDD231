@@ -1,3 +1,16 @@
-$background-color: #fff;
-$background-color-2: #f5f5f5;
-$main-color: #333;
+:root {
+  --color-surface: #fff;
+  --color-canvas: #f5f5f5;
+  --color-text: #333;
+  --color-border: #555;
+  --color-focus: #005fcc;
+  --space-small: 0.5rem;
+  --space-medium: 1rem;
+  --space-large: 1.5rem;
+  --space-xlarge: 2rem;
+  --font-body: Arial, sans-serif;
+}
+
+$background-color: var(--color-surface);
+$background-color-2: var(--color-canvas);
+$main-color: var(--color-text);

@@ -2,26 +2,65 @@
 @use "abstracts/mixins" as *;
 @use "components/header";
 @use "components/home.scss";
+@use "components/about";
 @use "components/footer";
 @use "components/project-cards";
 @use "components/form";
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+main:focus {
+  outline: none;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  background-color: $background-color;
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+main {
+  min-width: 0;
+  padding: clamp(var(--space-medium), 3vw, var(--space-xlarge));
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+  line-height: 1.25;
+}
+
+p,
+h1,
+h2,
+h3,
+label {
+  overflow-wrap: anywhere;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    * {
-        transition: none !important;
-    }
-}
-
-body{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    font-family: Arial, sans-serif;
-    background-color: $background-color;
-    max-width: 1360px;
-    margin: 0 auto;
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
