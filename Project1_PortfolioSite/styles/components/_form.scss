@@ -9,8 +9,10 @@
     width: min(100%, 500px);
     padding: var(--space-large);
     background-color: $background-color;
+    border: 1px solid var(--color-border);
+    border-top: 4px solid var(--color-ochre);
     border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 8px rgba(36, 35, 33, 0.06);
     margin: 20px auto;
 
     h2 {
@@ -45,10 +47,15 @@ form {
         min-height: 44px;
         padding: var(--space-small) var(--space-medium);
         border: 1px solid $main-color;
+        border-left: 4px solid var(--color-teal);
         border-radius: 5px;
         background-color: $main-color;
         color: $background-color;
         font: inherit;
         cursor: pointer;
+
+        &:hover {
+            border-left-color: var(--color-coral);
+        }
     }
 }

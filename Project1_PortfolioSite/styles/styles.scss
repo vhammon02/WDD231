@@ -27,7 +27,7 @@ body {
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.5;
-  background-color: $background-color;
+  background-color: $background-color-2;
   max-width: 1360px;
   margin: 0 auto;
 }
@@ -38,6 +38,7 @@ img {
 
 main {
   min-width: 0;
+  background-color: $background-color-2;
   padding: clamp(var(--space-medium), 3vw, var(--space-xlarge));
 }
 
@@ -52,6 +53,11 @@ h2,
 h3,
 label {
   overflow-wrap: anywhere;
+}
+
+::selection {
+  background-color: var(--color-ochre);
+  color: var(--color-black);
 }
 
 @media (prefers-reduced-motion: reduce) {

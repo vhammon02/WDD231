@@ -31,14 +31,27 @@ div#projects {
   margin: 0;
   padding: 0;
   background-color: $background-color;
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-teal);
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
-  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 2px 8px rgba(36, 35, 33, 0.06);
   flex-shrink: 0;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+
+  &:nth-child(3n + 2) {
+    border-top-color: var(--color-coral);
+  }
+
+  &:nth-child(3n) {
+    border-top-color: var(--color-ochre);
+  }
 
   &:hover {
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 8px 18px rgba(36, 35, 33, 0.12);
+    transform: translateY(-2px);
   }
 
   img {
@@ -48,6 +61,7 @@ div#projects {
     aspect-ratio: 16 / 9;
     object-fit: cover;
     background-color: #e8e8e8;
+    border-radius: 6px;
   }
 
   .project-card-content {
@@ -89,7 +103,8 @@ div#projects {
   padding: var(--space-small) var(--space-large) var(--space-small)
     var(--space-medium);
   border: 1px solid var(--color-border);
-  border-radius: 5px;
+  border-left: 4px solid var(--color-teal);
+  border-radius: 6px;
   background-color: $background-color;
   color: $main-color;
   font: inherit;
@@ -108,8 +123,26 @@ div#projects {
   }
 }
 
+main section > div:first-child h2::after {
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-inline-start: 0.9rem;
+  border-radius: 50%;
+  background-color: var(--color-teal);
+  box-shadow:
+    0.75rem 0 0 -0.08rem var(--color-coral),
+    1.5rem 0 0 -0.08rem var(--color-ochre);
+  content: "";
+  vertical-align: middle;
+}
+
 @media (prefers-reduced-motion: reduce) {
   #projects .project-card {
     transition: none;
+  }
+
+  #projects .project-card:hover {
+    transform: none;
   }
 }
