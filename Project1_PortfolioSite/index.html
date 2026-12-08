@@ -13,13 +13,13 @@
 
 <body>
     <header>
-        <div tabindex="0" id="skipLink">
+        <div id="skipLink">
             <a href="#main-content">Skip to main content</a>
         </div>
     <div id="header-content">
         <h1>DeVon Hammon</h1>
-        <button id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="site-navigation" aria-expanded="false">☰</button>
-        <nav id="site-navigation">
+        <button id="menu-toggle" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false">☰</button>
+        <nav id="site-navigation" aria-label="Primary navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="index.html">Projects</a></li>
@@ -33,18 +33,21 @@
     </header>
  
 
-    <main>
-        <section id="main-content">
+    <main id="main-content" tabindex="-1">
+        <section>
             <div>
                 <h2>Welcome to My Portfolio</h2>
                 <p>This is a showcase of my work and projects.</p>
             </div>
-            <select id="projectsFilter">
-                <option value="all">Show All</option>
-                <option value="ui">UI Design Projects</option>
-                <option value="wdd">Web Development Projects</option>
-                <option value="gd">Graphic Design Projects</option>
-            </select>
+            <div class="project-filter">
+                <label for="projectsFilter">Filter projects</label>
+                <select id="projectsFilter">
+                    <option value="all">Show All</option>
+                    <option value="ui">UI Design Projects</option>
+                    <option value="wdd">Web Development Projects</option>
+                    <option value="gd">Graphic Design Projects</option>
+                </select>
+            </div>
             <div id="projects">
                 <!-- Project cards are generated here. -->
             </div>

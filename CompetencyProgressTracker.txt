@@ -28,13 +28,13 @@ Competency passed: [ ]  Date: ______________  Instructor/TA: ___________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | --- | --- | --- | --- |
-| [ ] | Build a mobile-first layout with Flexbox, Grid, media queries, and relative sizing. |  |  |
+| [X] | Build a mobile-first layout with Flexbox, Grid, media queries, and relative sizing. |  |  |
 | [ ] | Create a visual system with custom properties, spacing, typography, and color choices. |  |  |
 | [ ] | Handle long text, different images, narrow screens, and wider screens without breaking the layout. |  |  |
 | [ ] | Organize shared and component-specific styles so they are easy to find and change. |  |  |
 | [ ] | Check color contrast, readable text sizing, and spacing that supports comprehension and comfortable interaction. |  |  |
 | [ ] | Test reflow, zoom, and text enlargement. |  |  |
-| [ ] | Consider motion, animation, and touch-target size as part of an inclusive interface. |  |  |
+| [X] | Consider motion, animation, and touch-target size as part of an inclusive interface. |  |  |
 
 ## 3. JavaScript, the DOM, and events
 
@@ -42,10 +42,10 @@ Competency passed: [ ]  Date: ______________  Instructor/TA: ___________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | --- | --- | --- | --- |
-| [ ] | Use variables, functions, arrays, objects, conditionals, and loops to represent and process information. |  |  |
-| [ ] | Select DOM elements and update content, attributes, classes, and generated markup. |  |  |
-| [ ] | Respond to click, input, submit, and change events as appropriate. |  |  |
-| [ ] | Separate data, rendering, and event-handling responsibilities into understandable functions. |  |  |
+| [X] | Use variables, functions, arrays, objects, conditionals, and loops to represent and process information. |  |  |
+| [X] | Select DOM elements and update content, attributes, classes, and generated markup. |  |  |
+| [X] | Respond to click, input, submit, and change events as appropriate. |  |  |
+| [X] | Separate data, rendering, and event-handling responsibilities into understandable functions. |  |  |
 
 ## 4. Data-driven rendering and modules
 

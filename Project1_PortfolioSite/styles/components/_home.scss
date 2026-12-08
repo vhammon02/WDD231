@@ -5,10 +5,14 @@ main {
     display: flex;
     flex-direction: column;
     color: $main-color;
-    background-color: $background-color-2;
-    padding: 16px;
-    section{
-        height: 100vh;
-        
-    }
-} 
+    background-color: $background-color;
+}
+
+#about-container {
+    width: min(100%, 65ch);
+    margin-inline: auto;
+}
+
+main section {
+    min-width: 0;
+}
