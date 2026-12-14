@@ -13,32 +13,32 @@ Term: Fall 2026
 
 ## 1. Semantic and accessible HTML
 
-Competency passed: [ ]  Date: ______________  Instructor/TA: ______________________________
+Competency passed: [X]  Date: ______________  Instructor/TA: ______________________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | Yes | --- | --- | Contract 2-3 - portfolio page |
 | [X] | Choose HTML elements according to meaning and structure. |  |  |
 | [X] | Create headings, landmarks, navigation, forms, labels, buttons, and meaningful links. |  |  |
 | [X] | Support keyboard navigation, visible focus, readable text, useful alt text, and appropriate names for interactive controls. |  |  |
-| [ ] | Check a page with keyboard-only navigation, browser tools, and an accessibility checker. |  |  |
+| [X] | Check a page with keyboard-only navigation, browser tools, and an accessibility checker. |  |  |
 
 ## 2. Responsive CSS and inclusive visual design
 
-Competency passed: [ ]  Date: ______________  Instructor/TA: ______________________________
+Competency passed: [X]  Date: ______________  Instructor/TA: ______________________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | --- | --- | --- | --- |
 | [X] | Build a mobile-first layout with Flexbox, Grid, media queries, and relative sizing. |  |  |
-| [ ] | Create a visual system with custom properties, spacing, typography, and color choices. |  |  |
-| [ ] | Handle long text, different images, narrow screens, and wider screens without breaking the layout. |  |  |
-| [ ] | Organize shared and component-specific styles so they are easy to find and change. |  |  |
-| [ ] | Check color contrast, readable text sizing, and spacing that supports comprehension and comfortable interaction. |  |  |
-| [ ] | Test reflow, zoom, and text enlargement. |  |  |
+| [X] | Create a visual system with custom properties, spacing, typography, and color choices. |  |  |
+| [X] | Handle long text, different images, narrow screens, and wider screens without breaking the layout. |  |  |
+| [X] | Organize shared and component-specific styles so they are easy to find and change. |  |  |
+| [X] | Check color contrast, readable text sizing, and spacing that supports comprehension and comfortable interaction. |  |  |
+| [X] | Test reflow, zoom, and text enlargement. |  |  |
 | [X] | Consider motion, animation, and touch-target size as part of an inclusive interface. |  |  |
 
 ## 3. JavaScript, the DOM, and events
 
-Competency passed: [ ]  Date: ______________  Instructor/TA: ______________________________
+Competency passed: [X]  Date: ______________  Instructor/TA: ______________________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Competency passed: [ ]  Date: ______________  Instructor/TA: ___________________
 
 ## 4. Data-driven rendering and modules
 
-Competency passed: [ ]  Date: ______________  Instructor/TA: ______________________________
+Competency passed: [X]  Date: ______________  Instructor/TA: ______________________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Competency passed: [ ]  Date: ______________  Instructor/TA: ___________________
 
 ## 5. APIs and asynchronous programming
 
-Competency passed: [ ]  Date: ______________  Instructor/TA: ______________________________
+Competency passed: [X]  Date: ______________  Instructor/TA: ______________________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ Competency passed: [ ]  Date: ______________  Instructor/TA: ___________________
 
 ## 7. SEO
 
-Competency passed: [ ]  Date: ______________  Instructor/TA: ______________________________
+Competency passed: [X]  Date: ______________  Instructor/TA: ______________________________
 
 | Peer reviewed | Slice | Peer name and date | Evidence note or link |
 | --- | --- | --- | --- |

@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build:css": "sass --no-source-map styles/styles.scss styles/styles.css",
+    "build": "npm run build:css && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
